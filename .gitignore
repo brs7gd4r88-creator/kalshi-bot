@@ -1,0 +1,33 @@
+# Secrets
+*.pem
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.log
+data/.fuse_*
+data/models/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Deploy artifacts
+*.tar.gz
